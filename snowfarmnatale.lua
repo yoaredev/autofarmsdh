@@ -19,8 +19,8 @@ local holdPosition = nil
 local spinAngle = 0
 local travelDir = Vector3.new(0, 0, -1) -- direção do movimento (nariz da "bala")
 
-local tweenSpeed = 23   -- velocidade normal (studs/s)
-local fleeSpeed = 23   -- velocidade ao fugir do assassino
+local tweenSpeed = 22   -- velocidade normal (studs/s)
+local fleeSpeed = 22   -- velocidade ao fugir do assassino
 local spinSpeed = 30    -- rad/s do giro em torno do próprio eixo
 local mapMargin = 60    -- tolerância (studs) para considerar que está dentro do mapa
 local dangerRadius = 11
